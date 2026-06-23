@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "audit-engine"
+version = "0.1.0"
+description = "会计勾稽规则引擎 — Automated financial auditing rule engine for Chinese banking data"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "openpyxl>=3.1.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/Willsgao/audit-engine"
+
+[tool.setuptools.packages.find]
+where = ["src"]
